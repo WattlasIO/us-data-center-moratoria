@@ -3,7 +3,7 @@
 County-level counts of US data center campuses by stage, joined to local data center moratoria. Open data from [Wattlas](https://wattlas.io), CC BY 4.0.
 
 - Release: 2026Q4, as of 2026-12-06
-- Rows: 1,155 counties, each with at least one public Wattlas campus or one data center moratorium record
+- Rows: 1,154 counties, each with at least one public Wattlas campus or one data center moratorium record
 - Files: `data.csv`, `query_examples.sql`, `CITATION.cff`, `LICENSE`
 - DOI: https://doi.org/10.5281/zenodo.24913844
 - Mirrors: [HuggingFace](https://huggingface.co/datasets/wattlas-io/us-data-center-counties), [Kaggle](https://www.kaggle.com/datasets/wattlas/us-data-center-campuses-moratoria-by-county)
@@ -12,9 +12,9 @@ County-level counts of US data center campuses by stage, joined to local data ce
 
 | Measure | Count |
 | --- | ---: |
-| Pipeline campuses with a known county | 1,162 |
+| Pipeline campuses with a known county | 1,169 |
 | Counties with pipeline campuses and a local moratorium in force | 116 |
-| Pipeline campuses in those counties | 444 (38%) |
+| Pipeline campuses in those counties | 445 (38%) |
 | Of those, at site permit, building permit or under construction | 261 |
 | Counties with operating campuses, no pipeline campus and a moratorium in force | 91 |
 | Pipeline counties with a moratorium pending or proposed | 19 |

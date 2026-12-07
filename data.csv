@@ -8,7 +8,7 @@ AL,Cullman County,01043,0,0,0,0,0,0,0,0,0,1,0,0,2026-12-06,https://wattlas.io/pr
 AL,DeKalb County,01049,0,0,0,0,0,0,0,0,0,1,0,0,2026-12-06,https://wattlas.io/projects/state/al/
 AL,Etowah County,01055,0,1,0,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/al/
 AL,Jackson County,01071,0,1,0,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/al/
-AL,Jefferson County,01073,3,2,3,1,0,0,2,0,0,5,1,0,2026-12-06,https://wattlas.io/projects/state/al/
+AL,Jefferson County,01073,3,2,2,1,0,0,2,0,0,5,1,0,2026-12-06,https://wattlas.io/projects/state/al/
 AL,Lee County,01081,1,1,0,1,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/al/
 AL,Limestone County,01083,0,0,0,0,0,0,0,0,0,0,0,1,2026-12-06,https://wattlas.io/projects/state/al/
 AL,Lowndes County,01085,1,0,0,1,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/al/
@@ -33,7 +33,7 @@ AR,Pulaski County,05119,1,8,2,1,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/pr
 AR,Union County,05139,0,0,0,0,0,0,0,0,0,1,0,0,2026-12-06,https://wattlas.io/projects/state/ar/
 AZ,Cochise County,04003,0,1,0,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/az/
 AZ,Coconino County,04005,0,1,1,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/az/
-AZ,Maricopa County,04013,36,97,38,4,0,0,22,7,3,0,0,0,2026-12-06,https://wattlas.io/projects/state/az/
+AZ,Maricopa County,04013,37,97,37,4,0,0,22,7,4,0,0,0,2026-12-06,https://wattlas.io/projects/state/az/
 AZ,Pima County,04019,1,11,2,0,0,0,1,0,0,1,0,0,2026-12-06,https://wattlas.io/projects/state/az/
 AZ,Pinal County,04021,0,2,1,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/az/
 AZ,Santa Cruz County,04023,0,1,0,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/az/
@@ -61,7 +61,7 @@ CA,San Joaquin County,06077,0,2,0,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.i
 CA,San Luis Obispo County,06079,1,3,1,0,0,0,1,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/ca/
 CA,San Mateo County,06081,0,6,5,0,0,0,0,0,0,0,1,0,2026-12-06,https://wattlas.io/projects/state/ca/
 CA,Santa Barbara County,06083,0,3,0,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/ca/
-CA,Santa Clara County,06085,11,130,29,3,0,0,6,1,1,2,0,0,2026-12-06,https://wattlas.io/projects/state/ca/
+CA,Santa Clara County,06085,11,130,28,3,0,0,6,1,1,2,0,0,2026-12-06,https://wattlas.io/projects/state/ca/
 CA,Santa Cruz County,06087,0,1,0,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/ca/
 CA,Sierra County,06091,0,1,0,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/ca/
 CA,Stanislaus County,06099,0,2,0,0,0,0,0,0,0,1,0,0,2026-12-06,https://wattlas.io/projects/state/ca/
@@ -128,7 +128,7 @@ FL,Osceola County,12097,0,1,0,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/pr
 FL,Palm Beach County,12099,0,9,0,0,0,0,0,0,0,1,0,0,2026-12-06,https://wattlas.io/projects/state/fl/
 FL,Pasco County,12101,0,0,0,0,0,0,0,0,0,2,0,0,2026-12-06,https://wattlas.io/projects/state/fl/
 FL,Pinellas County,12103,0,0,0,0,0,0,0,0,0,1,0,0,2026-12-06,https://wattlas.io/projects/state/fl/
-FL,Polk County,12105,1,6,2,0,0,1,0,0,0,1,0,0,2026-12-06,https://wattlas.io/projects/state/fl/
+FL,Polk County,12105,2,6,1,0,0,2,0,0,0,1,0,0,2026-12-06,https://wattlas.io/projects/state/fl/
 FL,Putnam County,12107,0,0,0,0,0,0,0,0,0,1,0,0,2026-12-06,https://wattlas.io/projects/state/fl/
 FL,Santa Rosa County,12113,0,0,0,0,0,0,0,0,0,1,0,0,2026-12-06,https://wattlas.io/projects/state/fl/
 FL,Sarasota County,12115,0,0,0,0,0,0,0,0,0,2,0,0,2026-12-06,https://wattlas.io/projects/state/fl/
@@ -256,7 +256,7 @@ ID,Elmore County,16039,0,0,0,0,0,0,0,0,0,1,0,0,2026-12-06,https://wattlas.io/pro
 ID,Kootenai County,16055,0,4,1,0,0,0,0,0,0,0,1,0,2026-12-06,https://wattlas.io/projects/state/id/
 IL,Champaign County,17019,0,2,0,0,0,0,0,0,0,1,0,0,2026-12-06,https://wattlas.io/projects/state/il/
 IL,Coles County,17029,0,1,0,0,0,0,0,0,0,1,0,0,2026-12-06,https://wattlas.io/projects/state/il/
-IL,Cook County,17031,34,98,13,9,1,0,13,7,4,0,0,1,2026-12-06,https://wattlas.io/projects/state/il/
+IL,Cook County,17031,35,98,11,9,1,0,13,7,5,0,0,1,2026-12-06,https://wattlas.io/projects/state/il/
 IL,DeKalb County,17037,3,1,1,0,0,2,1,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/il/
 IL,DuPage County,17043,14,51,11,2,0,0,10,0,2,1,0,0,2026-12-06,https://wattlas.io/projects/state/il/
 IL,Effingham County,17049,0,0,1,0,0,0,0,0,0,1,0,0,2026-12-06,https://wattlas.io/projects/state/il/
@@ -304,7 +304,7 @@ IN,Franklin County,18047,0,0,0,0,0,0,0,0,0,1,0,0,2026-12-06,https://wattlas.io/p
 IN,Fulton County,18049,1,0,0,1,0,0,0,0,0,1,0,0,2026-12-06,https://wattlas.io/projects/state/in/
 IN,Grant County,18053,0,0,0,0,0,0,0,0,0,1,0,0,2026-12-06,https://wattlas.io/projects/state/in/
 IN,Hamilton County,18057,0,3,0,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/in/
-IN,Hendricks County,18063,1,1,1,1,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/in/
+IN,Hendricks County,18063,1,1,0,1,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/in/
 IN,Howard County,18067,0,0,0,0,0,0,0,0,0,1,0,0,2026-12-06,https://wattlas.io/projects/state/in/
 IN,Huntington County,18069,0,0,0,0,0,0,0,0,0,1,0,0,2026-12-06,https://wattlas.io/projects/state/in/
 IN,Jasper County,18073,0,0,1,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/in/
@@ -665,7 +665,7 @@ NJ,Somerset County,34035,0,7,2,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/p
 NJ,Sussex County,34037,0,3,0,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/nj/
 NJ,Union County,34039,2,1,1,0,0,0,1,0,1,0,0,0,2026-12-06,https://wattlas.io/projects/state/nj/
 NM,Bernalillo County,35001,1,10,1,0,0,0,1,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/nm/
-NM,Chaves County,35005,0,0,1,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/nm/
+NM,Chaves County,35005,1,0,0,0,0,1,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/nm/
 NM,Colfax County,35007,0,0,0,0,0,0,0,0,0,1,0,0,2026-12-06,https://wattlas.io/projects/state/nm/
 NM,Doña Ana County,35013,1,1,0,0,0,0,0,0,1,0,0,0,2026-12-06,https://wattlas.io/projects/state/nm/
 NM,Grant County,35017,0,0,0,0,0,0,0,0,0,0,0,1,2026-12-06,https://wattlas.io/projects/state/nm/
@@ -811,7 +811,7 @@ OR,Polk County,41053,0,1,0,0,0,0,0,0,0,1,0,0,2026-12-06,https://wattlas.io/proje
 OR,Umatilla County,41059,2,4,1,0,0,0,1,0,1,0,0,0,2026-12-06,https://wattlas.io/projects/state/or/
 OR,Union County,41061,0,1,0,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/or/
 OR,Wasco County,41065,0,3,0,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/or/
-OR,Washington County,41067,5,30,11,0,0,0,4,0,1,0,1,0,2026-12-06,https://wattlas.io/projects/state/or/
+OR,Washington County,41067,5,30,10,0,0,0,4,0,1,0,1,0,2026-12-06,https://wattlas.io/projects/state/or/
 PA,Allegheny County,42003,5,31,4,1,1,0,3,0,0,0,1,0,2026-12-06,https://wattlas.io/projects/state/pa/
 PA,Armstrong County,42005,0,0,0,0,0,0,0,0,0,1,0,0,2026-12-06,https://wattlas.io/projects/state/pa/
 PA,Beaver County,42007,5,1,1,2,1,0,0,0,2,0,0,0,2026-12-06,https://wattlas.io/projects/state/pa/
@@ -881,7 +881,6 @@ SC,Spartanburg County,45083,2,2,0,0,0,1,1,0,0,1,0,0,2026-12-06,https://wattlas.i
 SC,Sumter County,45085,0,0,0,0,0,0,0,0,0,1,0,0,2026-12-06,https://wattlas.io/projects/state/sc/
 SC,York County,45091,2,2,2,0,0,0,0,0,2,1,0,0,2026-12-06,https://wattlas.io/projects/state/sc/
 SD,Brown County,46013,0,0,0,0,0,0,0,0,0,1,0,0,2026-12-06,https://wattlas.io/projects/state/sd/
-SD,Deuel County,46039,0,0,1,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/sd/
 SD,Lincoln County,46083,0,2,0,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/sd/
 SD,Minnehaha County,46099,1,5,1,1,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/sd/
 SD,Pennington County,46103,1,0,0,1,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/sd/
@@ -917,7 +916,7 @@ TN,Robertson County,47147,0,0,0,0,0,0,0,0,0,2,0,0,2026-12-06,https://wattlas.io/
 TN,Rutherford County,47149,0,1,0,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/tn/
 TN,Scott County,47151,0,1,0,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/tn/
 TN,Sevier County,47155,0,0,0,0,0,0,0,0,0,1,0,0,2026-12-06,https://wattlas.io/projects/state/tn/
-TN,Shelby County,47157,2,20,3,0,0,0,2,0,0,1,0,0,2026-12-06,https://wattlas.io/projects/state/tn/
+TN,Shelby County,47157,2,20,2,0,0,0,2,0,0,1,0,0,2026-12-06,https://wattlas.io/projects/state/tn/
 TN,Sullivan County,47163,0,1,0,0,0,0,0,0,0,2,0,0,2026-12-06,https://wattlas.io/projects/state/tn/
 TN,Sumner County,47165,1,4,0,0,0,0,1,0,0,0,0,1,2026-12-06,https://wattlas.io/projects/state/tn/
 TN,Trousdale County,47169,0,0,0,0,0,0,0,0,0,0,0,1,2026-12-06,https://wattlas.io/projects/state/tn/
@@ -955,7 +954,7 @@ TX,Dickens County,48125,1,2,0,0,0,0,1,0,0,0,0,0,2026-12-06,https://wattlas.io/pr
 TX,Ector County,48135,1,2,0,0,0,0,1,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/tx/
 TX,El Paso County,48141,2,10,1,0,0,0,1,0,1,0,0,0,2026-12-06,https://wattlas.io/projects/state/tx/
 TX,Ellis County,48139,7,5,1,0,0,1,5,0,1,0,0,0,2026-12-06,https://wattlas.io/projects/state/tx/
-TX,Fisher County,48151,1,0,1,0,0,0,1,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/tx/
+TX,Fisher County,48151,2,0,0,0,0,0,1,0,1,0,0,0,2026-12-06,https://wattlas.io/projects/state/tx/
 TX,Floyd County,48153,2,0,0,1,0,0,1,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/tx/
 TX,Fort Bend County,48157,0,1,0,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/tx/
 TX,Glasscock County,48173,1,0,0,0,0,0,1,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/tx/
@@ -1013,7 +1012,7 @@ TX,Ward County,48475,1,2,0,0,0,0,1,0,0,0,0,0,2026-12-06,https://wattlas.io/proje
 TX,Washington County,48477,1,0,1,1,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/tx/
 TX,Webb County,48479,1,7,0,1,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/tx/
 TX,Wharton County,48481,1,0,0,0,0,0,1,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/tx/
-TX,Wichita County,48485,0,2,2,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/tx/
+TX,Wichita County,48485,1,2,1,0,0,1,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/tx/
 TX,Wilbarger County,48487,3,0,0,1,0,0,1,0,1,0,0,0,2026-12-06,https://wattlas.io/projects/state/tx/
 TX,Willacy County,48489,1,1,0,0,0,0,1,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/tx/
 TX,Williamson County,48491,5,7,2,0,0,2,3,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/tx/
@@ -1064,7 +1063,7 @@ VA,Manassas city,51683,4,14,0,0,0,0,3,0,1,0,0,0,2026-12-06,https://wattlas.io/pr
 VA,Mecklenburg County,51117,5,6,4,1,0,0,4,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/va/
 VA,Montgomery County,51121,0,1,0,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/va/
 VA,Norfolk city,51710,0,6,0,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/va/
-VA,Orange County,51137,0,0,1,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/va/
+VA,Orange County,51137,1,0,0,0,0,1,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/va/
 VA,Petersburg city,51730,0,1,0,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/va/
 VA,Pittsylvania County,51143,1,0,0,0,1,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/va/
 VA,Portsmouth city,51740,0,1,1,0,0,0,0,0,0,0,0,0,2026-12-06,https://wattlas.io/projects/state/va/
