@@ -91,8 +91,9 @@ Licence: CC BY 4.0. Reuse it for any purpose with credit to Wattlas, https://wat
 
 Cite as: Wattlas (2026). Wattlas US data center campuses and moratoria by county, 2026Q4. https://doi.org/10.5281/zenodo.24913844
 
+- **Facility map input:** Data centers (c) Ringmast4r - Global-Data-Center-Map, https://github.com/Ringmast4r/Global-Data-Center-Map (attribution licence). Aggregated into county counts.
 - **Moratorium records:** Michael Bommarito, *moratorium-data-2026* (Moratorium Nation), https://github.com/mjbommar/moratorium-data-2026, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). County counts in `moratoria_*` are aggregated from that dataset alongside public county filing records.
-- **OpenStreetMap & IM3 Atlas:** Pacific Northwest National Laboratory, *IM3 Open Source Data Center Atlas* (https://github.com/IMMM-SFA/datacenter-atlas), and © OpenStreetMap contributors (https://www.openstreetmap.org/copyright), licensed under ODbL 1.0 (https://opendatacommons.org/licenses/odbl/1-0/). Used as inputs to county-level campus counts; this release publishes aggregate county totals only (a Produced Work, with no extractable coordinates, footprints, or individual records).
+- **OpenStreetMap & IM3 Atlas:** Pacific Northwest National Laboratory, *IM3 Open Source Data Center Atlas* (DOI: https://doi.org/10.57931/17054299), and © OpenStreetMap contributors (https://www.openstreetmap.org/copyright), licensed under ODbL 1.0 (https://opendatacommons.org/licenses/odbl/1-0/). Used as inputs to county-level campus counts; no OpenStreetMap or IM3 features, geometries or records are reproduced.
 - **Epoch AI:** Epoch AI, *Frontier Data Centers Hub* (https://epoch.ai/data/data-centers), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Aggregated into county counts.
 - **No Conshy Data Centers:** No Conshy Data Centers, *Follow the Money* (https://noconshydatacenters.com/follow-the-money), licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Aggregated into Pennsylvania county counts.
 - **County FIPS & boundaries:** U.S. Census Bureau, *2024 Gazetteer Files — Counties* (Public Domain).

@@ -1,10 +1,11 @@
 Wattlas US data center campuses and moratoria by county
 
 This dataset is licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0).
+CC BY 4.0 covers Wattlas's compilation; upstream inputs remain under their own licences (see README.md).
 You may share and adapt it for any purpose, including commercially, as long as you give appropriate credit,
 link to the licence, and indicate if changes were made.
 
 Licence text: https://creativecommons.org/licenses/by/4.0/legalcode
 Summary: https://creativecommons.org/licenses/by/4.0/
 
-Attribution: Wattlas, https://wattlas.io, and the upstream dataset credits in README.md (CC BY 4.0 and ODbL 1.0 attributions).
+Attribution: Wattlas, https://wattlas.io, and the upstream dataset credits in README.md (including CC BY 4.0, ODbL 1.0, and attribution-licensed inputs).
