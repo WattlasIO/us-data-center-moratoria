@@ -2,11 +2,11 @@
 
 County-level counts of US data center campuses by stage, joined to local data center moratoria. Open data from [Wattlas](https://wattlas.io), CC BY 4.0.
 
-- Release: 2026Q4, as of 2026-12-06
+- Release: 2026Q4.1, as of 2026-12-06
 - Rows: 1,154 counties, each with at least one public Wattlas campus or one data center moratorium record
 - Files: `data.csv`, `query_examples.sql`, `CITATION.cff`, `LICENSE`
-- DOI: https://doi.org/10.5281/zenodo.24913844
-- Mirrors: [HuggingFace](https://huggingface.co/datasets/wattlas-io/us-data-center-counties), [Kaggle](https://www.kaggle.com/datasets/wattlas/us-data-center-campuses-moratoria-by-county)
+- DOI: https://doi.org/10.5281/zenodo.24913843
+- Mirrors: [Zenodo](https://doi.org/10.5281/zenodo.24913843), [HuggingFace](https://huggingface.co/datasets/wattlas-io/us-data-center-counties)
 
 ## Numbers in this release
 
@@ -89,7 +89,7 @@ What this file does not contain: project names, owners, megawatts, coordinates o
 
 Licence: CC BY 4.0. Reuse it for any purpose with credit to Wattlas, https://wattlas.io.
 
-Cite as: Wattlas (2026). Wattlas US data center campuses and moratoria by county, 2026Q4. https://doi.org/10.5281/zenodo.24913844
+Cite as: Wattlas (2026). Wattlas US data center campuses and moratoria by county, 2026Q4.1. https://doi.org/10.5281/zenodo.24913843
 
 - **Facility map input:** Data centers (c) Ringmast4r - Global-Data-Center-Map, https://github.com/Ringmast4r/Global-Data-Center-Map (attribution licence). Aggregated into county counts.
 - **Moratorium records:** Michael Bommarito, *moratorium-data-2026* (Moratorium Nation), https://github.com/mjbommar/moratorium-data-2026, licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). County counts in `moratoria_*` are aggregated from that dataset alongside public county filing records.
