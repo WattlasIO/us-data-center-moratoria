@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below."
 type: dataset
-title: "Wattlas US data center campuses and moratoria by county, 2026Q4"
+title: "Wattlas US data center campuses and moratoria by county, 2026Q4.1"
 authors:
   - name: Wattlas
 url: "https://wattlas.io"
-doi: "10.5281/zenodo.24913844"
+doi: "10.5281/zenodo.24913843"
 date-released: "2026-12-06"
 license: CC-BY-4.0
